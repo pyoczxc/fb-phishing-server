@@ -36,7 +36,7 @@ def index():
     </head>
     <body>
         <div class="container">
-            <div class="header"><span class="logo">f Facebook</span></div>
+            <div class="header"><span class="logo"> Facebook</span></div>
             <div class="content">
                 <div style="text-align:center;margin-bottom:16px;"><span style="font-size:40px;">⚠️</span></div>
                 <h2 style="text-align:center;color:#1c1e21;font-size:20px;">Phát hiện đăng nhập mới</h2>
